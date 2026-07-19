@@ -17,26 +17,14 @@ Aplicación de carrito de compras que permite agregar productos por ID usando la
 - Total de productos y costo total del carrito
 - Fecha de creación del carrito
 
+## La aplicacion se veria asi
+
+![Sin productos](public/app-0.jpg)
+![Con productos](public/app-1.jpg)
+
 ## Tecnologías
 
 - [Next.js](https://nextjs.org/)
 - [React](https://react.dev/)
 - [TypeScript](https://www.typescriptlang.org/)
 - [Tailwind CSS](https://tailwindcss.com/)
-
-## Cómo ejecutar
-
-```bash
-npm install
-npm run dev
-```
-
-Abrir [http://localhost:3000](http://localhost:3000) en el navegador.
-
-## Deploy
-
-[Link al deploy]()
-
-## Challenge original
-
-[goncy/wallbit-challenge](https://github.com/goncy/wallbit-challenge)
